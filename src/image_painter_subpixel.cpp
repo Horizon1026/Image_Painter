@@ -165,7 +165,7 @@ void ImagePainter::DrawString(ImageType &image, const std::string &str, float x,
         if (u < 0 || v < 0 || u >= text_width || v >= font_size) {
             return 0.0f;
         }
-        const auto glyph = static_cast<size_t>(u / width);
+        const auto glyph = static_cast<uint32_t>(u / width);
         if (glyph >= str.size()) {
             return 0.0f;
         }
